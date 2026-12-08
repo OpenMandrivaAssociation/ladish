@@ -12,7 +12,7 @@ Summary:	LADI Audio Session Handler
 Name:		ladish
 Version:	1.3
 Release:	5
-License:	GPLv2+
+License:	GPL-2.0-or-later
 Group:		Sound
 # Original Url: https://ladish.org
 Url:		https://gitea.ladish.org/LADI/ladish
