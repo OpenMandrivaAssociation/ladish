@@ -11,7 +11,7 @@
 Summary:	LADI Audio Session Handler
 Name:		ladish
 Version:	1.3
-Release:	6
+Release:	7
 License:	GPL-2.0-or-later
 Group:		Sound
 Url:		https://ladish.org/
@@ -210,8 +210,8 @@ pushd laditools
 	cp ./{g15ladi,ladi-control-center,ladi-player,ladi-system-log,ladi-system-tray,wmladi} %{buildroot}%{_bindir}
 popd
 
-# Add a compatibility symlink for old lash library
-ln -s liblash.so %{buildroot}%{_libdir}/liblash.so.1
+# liblash.so has SONAME liblash.so. Do not also install it as liblash.so.1.
+# LASH 0.6 owns that filename, and the symlink does not provide the SONAME.
 
 # We pick those with our macro
 rm -f %{buildroot}%{_datadir}/%{name}/{AUTHORS,NEWS,README.adoc}
